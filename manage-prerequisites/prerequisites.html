@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Prerequisites</title>
+    <link rel="stylesheet" href="prerequisites.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <nav>
+            <a href="../admin-dashboard/admin-dashboard.html">Dashboard</a>
+            <a href="../manage-courses/manage-courses.html">Manage Courses</a>
+            <a class="active" href="prerequisites.html">Prerequisites</a>
+            <a href="../registrations/registrations.html">Registrations</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1>Manage Prerequisites</h1>
+            <p>Define prerequisite courses for registration rules.</p>
+        </header>
+
+        <p id="message"></p>
+
+        <section class="form-panel">
+            <h2>Add Prerequisite</h2>
+
+            <form id="prerequisiteForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="courseId">Course</label>
+                        <select id="courseId" name="course_id" required></select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prerequisiteCourseId">Required Prerequisite</label>
+                        <select id="prerequisiteCourseId" name="prerequisite_course_id" required></select>
+                    </div>
+                </div>
+
+                <button type="submit">Add Prerequisite</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Current Prerequisites</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course</th>
+                            <th>Prerequisite</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="prerequisitesTable">
+                        <tr>
+                            <td colspan="3">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="prerequisites.js"></script>
+</body>
+</html>

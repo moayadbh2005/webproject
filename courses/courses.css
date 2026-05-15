@@ -1,0 +1,188 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    background: #f4f7fb;
+    color: #1f2937;
+}
+
+.sidebar {
+    width: 240px;
+    background: #111827;
+    color: white;
+    padding: 24px;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar a,
+.sidebar button {
+    color: white;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.sidebar a:hover,
+.sidebar a.active,
+.sidebar button:hover {
+    background: #2563eb;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+header {
+    margin-bottom: 24px;
+}
+
+header h1 {
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #6b7280;
+}
+
+.search-panel {
+    margin-bottom: 20px;
+}
+
+.search-panel input {
+    width: 100%;
+    max-width: 460px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-panel input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+#message {
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.success {
+    color: #16a34a;
+}
+
+.error {
+    color: #dc2626;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.course-card {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.course-card h3 {
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+.course-code {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.course-description {
+    color: #4b5563;
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.course-info {
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.prerequisites {
+    margin-top: 12px;
+    padding: 10px;
+    background: #f9fafb;
+    border-radius: 6px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.register-btn {
+    width: 100%;
+    margin-top: 16px;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background: #1d4ed8;
+}
+
+.register-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.full {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.available {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}

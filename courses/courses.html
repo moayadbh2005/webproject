@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Student Registration System</title>
+    <link rel="stylesheet" href="courses.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Student Panel</h2>
+        <nav>
+            <a href="../student-dashboard/dashboard.html">Dashboard</a>
+            <a class="active" href="courses.html">Courses</a>
+            <a href="../my-courses/my-courses.html">My Courses</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Available Courses</h1>
+                <p id="welcomeText">Browse and register for available courses.</p>
+            </div>
+        </header>
+
+        <section class="search-panel">
+            <input type="text" id="searchInput" placeholder="Search by course code or title">
+        </section>
+
+        <p id="message"></p>
+
+        <section id="coursesContainer" class="courses-grid">
+            <p>Loading courses...</p>
+        </section>
+    </main>
+
+    <script src="courses.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrations Overview</title>
+    <link rel="stylesheet" href="registrations.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <nav>
+            <a href="../admin-dashboard/admin-dashboard.html">Dashboard</a>
+            <a href="../manage-courses/manage-courses.html">Manage Courses</a>
+            <a href="../manage-prerequisites/prerequisites.html">Prerequisites</a>
+            <a class="active" href="registrations.html">Registrations</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1>Student Registrations</h1>
+            <p>Review registered students and their courses.</p>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <span>Total Students</span>
+                <strong id="totalStudents">0</strong>
+            </div>
+            <div class="card">
+                <span>Total Registrations</span>
+                <strong id="totalRegistrations">0</strong>
+            </div>
+            <div class="card">
+                <span>Courses With Students</span>
+                <strong id="coursesWithStudents">0</strong>
+            </div>
+        </section>
+
+        <p id="message"></p>
+
+        <section class="panel">
+            <h2>Registration Records</h2>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by student, email, course code, or title">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student No.</th>
+                            <th>Student Name</th>
+                            <th>Email</th>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Registration Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="registrationsTable">
+                        <tr>
+                            <td colspan="6">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="registrations.js"></script>
+</body>
+</html>

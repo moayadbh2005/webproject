@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Student Registration System</title>
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <nav>
+            <a class="active" href="admin-dashboard.html">Dashboard</a>
+            <a href="../manage-courses/manage-courses.html">Manage Courses</a>
+            <a href="../manage-prerequisites/prerequisites.html">Prerequisites</a>
+            <a href="../registrations/registrations.html">Registrations</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p id="welcomeText">Loading admin data...</p>
+            </div>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <span>Total Students</span>
+                <strong id="totalStudents">0</strong>
+            </div>
+            <div class="card">
+                <span>Total Courses</span>
+                <strong id="totalCourses">0</strong>
+            </div>
+            <div class="card">
+                <span>Total Registrations</span>
+                <strong id="totalRegistrations">0</strong>
+            </div>
+            <div class="card">
+                <span>Full Courses</span>
+                <strong id="fullCourses">0</strong>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Course Registration Report</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Capacity</th>
+                            <th>Registered</th>
+                            <th>Remaining Seats</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reportTable">
+                        <tr>
+                            <td colspan="6">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

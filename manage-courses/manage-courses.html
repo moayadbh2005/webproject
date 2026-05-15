@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Courses - Student Registration System</title>
+    <link rel="stylesheet" href="manage-courses.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <nav>
+            <a href="../admin-dashboard/admin-dashboard.html">Dashboard</a>
+            <a class="active" href="manage-courses.html">Manage Courses</a>
+            <a href="../manage-prerequisites/prerequisites.html">Prerequisites</a>
+            <a href="../registrations/registrations.html">Registrations</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1>Manage Courses</h1>
+            <p>Add, edit, and delete course records.</p>
+        </header>
+
+        <p id="message"></p>
+
+        <section class="form-panel">
+            <h2 id="formTitle">Add New Course</h2>
+
+            <form id="courseForm">
+                <input type="hidden" id="courseId" name="course_id">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="courseCode">Course Code</label>
+                        <input type="text" id="courseCode" name="course_code" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="title">Course Title</label>
+                        <input type="text" id="title" name="title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="capacity">Capacity</label>
+                        <input type="number" id="capacity" name="capacity" min="1" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" rows="3"></textarea>
+                </div>
+
+                <div class="actions">
+                    <button type="submit" id="saveBtn">Add Course</button>
+                    <button type="button" id="cancelBtn">Cancel Edit</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Courses List</h2>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by code or title">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Title</th>
+                            <th>Description</th>
+                            <th>Capacity</th>
+                            <th>Registered</th>
+                            <th>Remaining</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="coursesTable">
+                        <tr>
+                            <td colspan="7">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="manage-courses.js"></script>
+</body>
+</html>

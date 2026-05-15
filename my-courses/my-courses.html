@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - Student Registration System</title>
+    <link rel="stylesheet" href="my-courses.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>Student Panel</h2>
+        <nav>
+            <a href="../student-dashboard/dashboard.html">Dashboard</a>
+            <a href="../courses/courses.html">Courses</a>
+            <a class="active" href="my-courses.html">My Courses</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>My Registered Courses</h1>
+                <p id="welcomeText">View and manage your current course registrations.</p>
+            </div>
+        </header>
+
+        <section class="summary-card">
+            <span>Total Registered Courses</span>
+            <strong id="registeredCount">0</strong>
+        </section>
+
+        <p id="message"></p>
+
+        <section class="panel">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course Title</th>
+                            <th>Capacity</th>
+                            <th>Registered</th>
+                            <th>Remaining</th>
+                            <th>Registration Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="myCoursesTable">
+                        <tr>
+                            <td colspan="7">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="my-courses.js"></script>
+</body>
+</html>
